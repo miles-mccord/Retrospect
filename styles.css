@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+}
+
+.home h2 {
+    text-align: center;
+    font-size: 3em;
+    color: white;
+}
+
+.services {
+    text-align: center;
+    background-color: black;
+    height:20vh;
+}
+
+.services ul {
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+    padding: 0;
+    margin: 0;
+}
+
+.services li {
+    list-style: none;
+    position: relative;
+    top: 20px;
+    font-size: 1.2em;
+}
+
+.services h2 {
+    font-size: 2.8em;
+}
+
+header {
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  background-color: black;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 1.1em;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+
+nav a:hover {
+    color: red;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.home {
+    background-image: url(grabient-kSJ3cTCIPAYAAP8.png);
+    height: 90vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.title {
+    position: relative;
+    top: 340px;
+}
+
+
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+nav {
+  position: fixed;
+  right: 40px;
+
+}
+
+.pricing {
+    background-color: black;
+    height: 50vh;
+}
+
+.pricing h2 {
+    text-align: center;
+    font-size: 2.8em;
+}
+
+.pricing ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+    position: relative;
+    top: 20px;
+}
+
+.pricing {
+    font-size: 1.1em;
+}
+
+.sign-up {
+   position: relative;
+   top: 50%;
+   left: 47%;
+}
+
+.home button {
+    background: transparent;
+    padding: 10px;
+    color: white;
+    font-size: 1.5em;
+    border: none;
+    font-weight: bolder;
+}
+
+.home button:hover {
+    font-weight: bolder;
+    color: red;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav ul {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .home {
+        min-height: 70vh;
+        height: auto;
+        padding: 48px 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        text-align: center;
+    }
+
+    .title {
+        top: 0;
+    }
+
+    .sign-up {
+        position: static;
+    }
+
+    .services,
+    .pricing {
+        height: auto;
+        padding: 32px 20px;
+    }
+
+    .services ul,
+    .pricing ul {
+        flex-wrap: wrap;
+        gap: 16px 24px;
+        position: static;
+        margin-top: 20px;
+    }
+
+    .services li {
+        top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    .home h2 {
+        font-size: 1.8em;
+    }
+
+    .services h2,
+    .pricing h2 {
+        font-size: 2.2em;
+    }
+
+    .services ul,
+    .pricing ul {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .pricing li {
+        max-width: 100%;
+    }
+}
+
+html, body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
